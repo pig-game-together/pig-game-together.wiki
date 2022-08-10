@@ -23,10 +23,10 @@
 6.게임 규칙 조작
 
 # 레이아웃
-<header> 로고, 게임 이름, 각종 링크
-<main> 게임 동작 화면  게임 규칙 조작
-<article> 게임 규칙
-<footer> 제작자, 주석
+- header 로고, 게임 이름, 각종 링크
+- main 게임 동작 화면  게임 규칙 조작
+- article 게임 규칙
+- footer 제작자, 주석
 
 # 하이
 ![image](https://user-images.githubusercontent.com/102947585/183853776-fb04f62b-611a-4a1f-8fc1-5c50b4f96df5.png)
