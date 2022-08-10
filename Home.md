@@ -1,7 +1,7 @@
-# ![image](https://user-images.githubusercontent.com/102947585/183851375-2190bc7e-5f0f-4634-8d74-2ba374989bff.png)Pig dice game
-기존 프로젝트 PigGame 사이트를 개선하며 기능 추가하는 프로젝트에 대한 기록입니다.
+# Pig dice game
+**기존 프로젝트 PigGame 사이트를 분석하여 기획을 하는 프로젝트입니다.**
 
-
+![image](https://user-images.githubusercontent.com/102947585/183851375-2190bc7e-5f0f-4634-8d74-2ba374989bff.png)
 
 
 # ✌🏻게임
@@ -22,8 +22,10 @@
 5. 입력받은 점수에 따라서 승률 확인
 6.게임 규칙 조작
 
-<레이아웃>
+# 레이아웃
 <header> 로고, 게임 이름, 각종 링크
 <main> 게임 동작 화면  게임 규칙 조작
 <article> 게임 규칙
 <footer> 제작자, 주석
+
+
