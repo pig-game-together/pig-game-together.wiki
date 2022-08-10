@@ -1,7 +1,7 @@
-# Pig dice game
+# ![image](https://user-images.githubusercontent.com/102947585/183851375-2190bc7e-5f0f-4634-8d74-2ba374989bff.png)Pig dice game
 기존 프로젝트 PigGame 사이트를 개선하며 기능 추가하는 프로젝트에 대한 기록입니다.
 
-![image](https://user-images.githubusercontent.com/102947585/183851375-2190bc7e-5f0f-4634-8d74-2ba374989bff.png)
+
 
 
 # ✌🏻게임
